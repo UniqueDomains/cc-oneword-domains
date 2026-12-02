@@ -4,9 +4,9 @@
 
 1,000 real .cc one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. Unique.domains tracks [59,469 names on .cc](https://unique.domains/tld/cc); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. Unique.domains tracks [62,646 names on .cc](https://unique.domains/tld/cc); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
 
-43,698 one-word .cc names are free to register today. Cheapest first year $3.11 at Spaceship, renewal $8.26 there. 144 .cc sales in the last 12 months, median $1,010.
+46,093 one-word .cc names are free to register today. Cheapest first year $3.11 at Spaceship, renewal $8.26 there. 144 .cc sales in the last 12 months, median $1,010.
 
 Live page: [unique.domains/tld/cc](https://unique.domains/tld/cc?utm_source=github&utm_medium=referral&utm_campaign=repo_cc_oneword_domains&utm_content=top_tld_page)
 
@@ -33,13 +33,17 @@ The first 20 rows of the file, in the file's order.
 | domain          | status    | purchase_price | renewal_price | attractiveness | demand | length |
 | --------------- | --------- | -------------- | ------------- | -------------- | ------ | ------ |
 | otherworldly.cc | available | $11            | —             | high           | low    | 12     |
+| melodica.cc     | available | $4.19          | $9.99         | high           | low    | 8      |
+| tamandua.cc     | available | $11            | —             | high           | low    | 8      |
 | blanco.cc       | resell    | —              | —             | high           | low    | 6      |
 | irksome.cc      | available | $3.99          | $8.80         | medium         | low    | 7      |
 | amalgamate.cc   | available | $4.19          | $9.99         | high           | low    | 10     |
 | contralto.cc    | available | $3.11          | $8.26         | high           | low    | 9      |
 | mingling.cc     | available | $4.19          | $9.99         | high           | low    | 8      |
 | goose.cc        | resell    | —              | —             | high           | low    | 5      |
+| delegee.cc      | available | $3.11          | $8.26         | high           | low    | 7      |
 | delible.cc      | available | $4.98          | $13.98        | medium         | low    | 7      |
+| hymenopteran.cc | available | $4.19          | $9.99         | high           | low    | 12     |
 | atm.cc          | resell    | —              | —             | high           | low    | 3      |
 | niv.cc          | resell    | —              | —             | high           | low    | 3      |
 | spiraling.cc    | available | $11            | $9.99         | high           | low    | 9      |
@@ -48,10 +52,6 @@ The first 20 rows of the file, in the file's order.
 | powerstroke.cc  | available | $4.19          | $9.99         | high           | low    | 11     |
 | fix.cc          | resell    | —              | —             | high           | medium | 3      |
 | currant.cc      | available | $11            | —             | high           | low    | 7      |
-| nanner.cc       | available | $3.99          | $8.80         | high           | low    | 6      |
-| sophisticate.cc | available | $4.19          | $9.99         | high           | low    | 12     |
-| tastes.cc       | available | $4.19          | $9.99         | high           | low    | 6      |
-| letterboxing.cc | available | $3.11          | $8.26         | high           | low    | 12     |
 
 ## What is in the data
 
@@ -70,7 +70,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 23,634 names in the live list today.
+- The files hold 1,000 rows of the 26,843 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
