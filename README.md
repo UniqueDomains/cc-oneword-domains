@@ -4,9 +4,9 @@
 
 1,000 real .cc one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. Unique.domains tracks [62,646 names on .cc](https://unique.domains/tld/cc); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. Unique.domains tracks [66,543 names on .cc](https://unique.domains/tld/cc); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
 
-46,093 one-word .cc names are free to register today. Cheapest first year $3.11 at Spaceship, renewal $8.26 there. 144 .cc sales in the last 12 months, median $1,010.
+49,310 one-word .cc names are free to register today. Cheapest first year $3.11 at Spaceship, renewal $8.26 there. 144 .cc sales in the last 12 months, median $1,010.
 
 Live page: [unique.domains/tld/cc](https://unique.domains/tld/cc?utm_source=github&utm_medium=referral&utm_campaign=repo_cc_oneword_domains&utm_content=top_tld_page)
 
@@ -46,12 +46,12 @@ The first 20 rows of the file, in the file's order.
 | hymenopteran.cc | available | $4.19          | $9.99         | high           | low    | 12     |
 | atm.cc          | resell    | —              | —             | high           | low    | 3      |
 | niv.cc          | resell    | —              | —             | high           | low    | 3      |
+| penciller.cc    | available | $4.19          | $9.99         | high           | low    | 9      |
 | spiraling.cc    | available | $11            | $9.99         | high           | low    | 9      |
+| heulandite.cc   | available | $11            | —             | high           | low    | 10     |
 | courteously.cc  | available | $4.19          | $9.99         | high           | low    | 11     |
 | gibson.cc       | resell    | —              | —             | high           | low    | 6      |
 | powerstroke.cc  | available | $4.19          | $9.99         | high           | low    | 11     |
-| fix.cc          | resell    | —              | —             | high           | medium | 3      |
-| currant.cc      | available | $11            | —             | high           | low    | 7      |
 
 ## What is in the data
 
@@ -70,7 +70,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 26,843 names in the live list today.
+- The files hold 1,000 rows of the 29,731 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
