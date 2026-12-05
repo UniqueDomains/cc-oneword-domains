@@ -1,18 +1,26 @@
-# Available .CC One-Word Domains
+# 53,796 Available One-Word .cc Domains
 
-**Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_cc_oneword_domains&utm_content=top_home).
+53,796 one-word .cc names are free to register today. Cheapest first year $3.11 at Spaceship, renewal $8.26 there. 144 .cc sales in the last 12 months, median $1,010.
 
-1,000 real .cc one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
+This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/cc?utm_source=github&utm_medium=referral&utm_campaign=repo_cc_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-Each word exists once on each ending. Unique.domains tracks [70,148 names on .cc](https://unique.domains/tld/cc); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+**[See all 53,796 names at unique.domains/tld/cc](https://unique.domains/tld/cc?utm_source=github&utm_medium=referral&utm_campaign=repo_cc_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/cc-oneword-domains/raw/main/cc.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/cc-oneword-domains/raw/main/cc.json) • [.com list (4,549 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (42,615 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (19,453)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/cc-oneword-domains/stargazers)
 
-52,347 one-word .cc names are free to register today. Cheapest first year $3.11 at Spaceship, renewal $8.26 there. 144 .cc sales in the last 12 months, median $1,010.
+**How many one-word .cc domains are still available?**
 
-Live page: [unique.domains/tld/cc](https://unique.domains/tld/cc?utm_source=github&utm_medium=referral&utm_campaign=repo_cc_oneword_domains&utm_content=top_tld_page)
+53,796 of the 71,739 .cc names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
-<img alt="updated: daily" src="https://img.shields.io/badge/updated-daily-0969da"> <img alt="extract: 1,000 rows" src="https://img.shields.io/badge/extract-1%2C000%20rows-8250df"> <img alt="formats: CSV | JSON" src="https://img.shields.io/badge/formats-CSV%20%7C%20JSON-f59e0b"> <img alt="licence: CC BY 4.0" src="https://img.shields.io/badge/licence-CC%20BY%204.0-2ea44f">
+**How much does a .cc domain cost?**
+
+Spaceship is the cheapest first year today at $3.11, and renews at $8.26.
+
+**What do .cc domains sell for?**
+
+144 .cc sales in the last 12 months, median $1,010.
 
 ## Download
+
+<img alt="updated: daily" src="https://img.shields.io/badge/updated-daily-0969da"> <img alt="extract: 1,000 rows" src="https://img.shields.io/badge/extract-1%2C000%20rows-8250df"> <img alt="formats: CSV | JSON" src="https://img.shields.io/badge/formats-CSV%20%7C%20JSON-f59e0b"> <img alt="licence: CC BY 4.0" src="https://img.shields.io/badge/licence-CC%20BY%204.0-2ea44f">
 
 - [cc.csv](https://github.com/UniqueDomains/cc-oneword-domains/raw/main/cc.csv), 1,000 rows
 - [cc.json](https://github.com/UniqueDomains/cc-oneword-domains/raw/main/cc.json), 1,000 rows
@@ -24,34 +32,34 @@ df = pd.read_csv("https://raw.githubusercontent.com/UniqueDomains/cc-oneword-dom
 print(df.head())
 ```
 
-Also on Kaggle, with every ending: [One-Word Domains by Ending](https://www.kaggle.com/datasets/uniquedomains/one-word-domains-by-ending).
+Also on <a href="https://www.kaggle.com/datasets/uniquedomains/one-word-domains-by-ending"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-20BEFF?logo=kaggle&logoColor=white"></a> <a href="https://huggingface.co/datasets/UniqueDomains/oneword-domains-by-ending"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black"></a>
 
 ## Sample rows
 
-The first 20 rows of the file, in the file's order.
+The first 20 names of the file in alphabetical order.
 
-| domain          | status    | purchase_price | renewal_price | attractiveness | demand | length |
-| --------------- | --------- | -------------- | ------------- | -------------- | ------ | ------ |
-| otherworldly.cc | available | $4.19          | $9.99         | high           | low    | 12     |
-| melodica.cc     | available | $4.19          | $9.99         | high           | low    | 8      |
-| tamandua.cc     | available | $11            | —             | high           | low    | 8      |
-| blanco.cc       | resell    | —              | —             | high           | low    | 6      |
-| kapal.cc        | available | $3.11          | $8.26         | high           | low    | 5      |
-| irksome.cc      | available | $3.99          | $8.80         | medium         | low    | 7      |
-| amalgamate.cc   | available | $4.19          | $9.99         | high           | low    | 10     |
-| contralto.cc    | available | $3.11          | $8.26         | high           | low    | 9      |
-| mingling.cc     | available | $4.19          | $9.99         | high           | low    | 8      |
-| goose.cc        | resell    | —              | —             | high           | low    | 5      |
-| delegee.cc      | available | $3.11          | $8.26         | high           | low    | 7      |
-| delible.cc      | available | $4.98          | $13.98        | medium         | low    | 7      |
-| hymenopteran.cc | available | $4.19          | $9.99         | high           | low    | 12     |
-| atm.cc          | resell    | —              | —             | high           | low    | 3      |
-| niv.cc          | resell    | —              | —             | high           | low    | 3      |
-| euromember.cc   | available | $3.99          | $8.80         | medium         | low    | 11     |
-| penciller.cc    | available | $4.19          | $9.99         | high           | low    | 9      |
-| spiraling.cc    | available | $11            | $9.99         | high           | low    | 9      |
-| heulandite.cc   | available | $11            | —             | high           | low    | 10     |
-| courteously.cc  | available | $4.19          | $9.99         | high           | low    | 11     |
+| domain          | status    | purchase_price | renewal_price | demand | length |
+| --------------- | --------- | -------------- | ------------- | ------ | ------ |
+| abiyuch.cc      | available | $4.19          | $9.99         | low    | 7      |
+| abjudicated.cc  | available | $11            | —             | low    | 11     |
+| abruption.cc    | available | $4.19          | $9.99         | low    | 9      |
+| abstractor.cc   | available | $5.98          | $13.98        | low    | 10     |
+| acas.cc         | available | $3.11          | $8.26         | low    | 4      |
+| accountancy.cc  | resell    | —              | —             | low    | 11     |
+| acidolysis.cc   | available | $11            | —             | low    | 10     |
+| acquiescence.cc | available | $3.11          | $8.26         | low    | 12     |
+| adhibit.cc      | available | $11            | —             | low    | 7      |
+| administrate.cc | available | $4.98          | $13.98        | low    | 12     |
+| adoptive.cc     | available | $3.11          | $8.26         | low    | 8      |
+| aerolite.cc     | available | $4.19          | $9.99         | low    | 8      |
+| affective.cc    | available | $4.98          | $13.98        | low    | 9      |
+| affordable.cc   | resell    | —              | —             | low    | 10     |
+| airbill.cc      | available | $4.19          | $9.99         | low    | 7      |
+| airlifted.cc    | available | $3.11          | $8.26         | low    | 9      |
+| airstrip.cc     | available | $4.98          | $13.98        | low    | 8      |
+| alamethicin.cc  | available | $3.11          | $8.26         | low    | 11     |
+| albums.cc       | resell    | —              | —             | low    | 6      |
+| alfridary.cc    | available | $4.19          | $9.99         | low    | 9      |
 
 ## What is in the data
 
@@ -70,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 31,315 names in the live list today.
+- The files hold 1,000 rows of the 34,398 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
