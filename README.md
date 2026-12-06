@@ -1,14 +1,14 @@
-# 53,796 Available One-Word .cc Domains
+# 56,849 Available One-Word .cc Domains
 
-53,796 one-word .cc names are free to register today. Cheapest first year $3.11 at Spaceship, renewal $8.26 there. 144 .cc sales in the last 12 months, median $1,010.
+56,849 one-word .cc names are free to register today. Cheapest first year $3.11 at Spaceship, renewal $8.26 there. 149 .cc sales in the last 12 months, median $1,030.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/cc?utm_source=github&utm_medium=referral&utm_campaign=repo_cc_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 53,796 names at unique.domains/tld/cc](https://unique.domains/tld/cc?utm_source=github&utm_medium=referral&utm_campaign=repo_cc_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/cc-oneword-domains/raw/main/cc.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/cc-oneword-domains/raw/main/cc.json) • [.com list (4,549 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (42,615 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (19,453)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/cc-oneword-domains/stargazers)
+**[See all 56,849 names at unique.domains/tld/cc](https://unique.domains/tld/cc?utm_source=github&utm_medium=referral&utm_campaign=repo_cc_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/cc-oneword-domains/raw/main/cc.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/cc-oneword-domains/raw/main/cc.json) • [.com list (5,194 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (44,891 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (20,529)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/cc-oneword-domains/stargazers)
 
 **How many one-word .cc domains are still available?**
 
-53,796 of the 71,739 .cc names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+56,849 of the 75,118 .cc names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .cc domain cost?**
 
@@ -16,7 +16,7 @@ Spaceship is the cheapest first year today at $3.11, and renews at $8.26.
 
 **What do .cc domains sell for?**
 
-144 .cc sales in the last 12 months, median $1,010.
+149 .cc sales in the last 12 months, median $1,030.
 
 ## Download
 
@@ -44,11 +44,12 @@ The first 20 names of the file in alphabetical order.
 | abjudicated.cc  | available | $11            | —             | low    | 11     |
 | abruption.cc    | available | $4.19          | $9.99         | low    | 9      |
 | abstractor.cc   | available | $5.98          | $13.98        | low    | 10     |
-| acas.cc         | available | $3.11          | $8.26         | low    | 4      |
 | accountancy.cc  | resell    | —              | —             | low    | 11     |
+| acenaphthene.cc | available | $4.19          | $9.99         | low    | 12     |
 | acidolysis.cc   | available | $11            | —             | low    | 10     |
 | acquiescence.cc | available | $3.11          | $8.26         | low    | 12     |
 | adhibit.cc      | available | $11            | —             | low    | 7      |
+| adiposis.cc     | available | $3.11          | $8.26         | low    | 8      |
 | administrate.cc | available | $4.98          | $13.98        | low    | 12     |
 | adoptive.cc     | available | $3.11          | $8.26         | low    | 8      |
 | aerolite.cc     | available | $4.19          | $9.99         | low    | 8      |
@@ -59,7 +60,6 @@ The first 20 names of the file in alphabetical order.
 | airstrip.cc     | available | $4.98          | $13.98        | low    | 8      |
 | alamethicin.cc  | available | $3.11          | $8.26         | low    | 11     |
 | albums.cc       | resell    | —              | —             | low    | 6      |
-| alfridary.cc    | available | $4.19          | $9.99         | low    | 9      |
 
 ## What is in the data
 
@@ -78,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 34,398 names in the live list today.
+- The files hold 1,000 rows of the 38,486 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
@@ -118,6 +118,7 @@ One-word domains by ending:
 - [.now](https://github.com/UniqueDomains/now-oneword-domains), [page](https://unique.domains/tld/now?utm_source=github&utm_medium=referral&utm_campaign=repo_cc_oneword_domains&utm_content=related_tld_page)
 - [.org](https://github.com/UniqueDomains/org-oneword-domains), [page](https://unique.domains/tld/org?utm_source=github&utm_medium=referral&utm_campaign=repo_cc_oneword_domains&utm_content=related_tld_page)
 - [.sh](https://github.com/UniqueDomains/sh-oneword-domains), [page](https://unique.domains/tld/sh?utm_source=github&utm_medium=referral&utm_campaign=repo_cc_oneword_domains&utm_content=related_tld_page)
+- [.si](https://github.com/UniqueDomains/si-oneword-domains), [page](https://unique.domains/tld/si?utm_source=github&utm_medium=referral&utm_campaign=repo_cc_oneword_domains&utm_content=related_tld_page)
 - [.to](https://github.com/UniqueDomains/to-oneword-domains), [page](https://unique.domains/tld/to?utm_source=github&utm_medium=referral&utm_campaign=repo_cc_oneword_domains&utm_content=related_tld_page)
 - [.tv](https://github.com/UniqueDomains/tv-oneword-domains), [page](https://unique.domains/tld/tv?utm_source=github&utm_medium=referral&utm_campaign=repo_cc_oneword_domains&utm_content=related_tld_page)
 - [.uk](https://github.com/UniqueDomains/uk-oneword-domains), [page](https://unique.domains/tld/uk?utm_source=github&utm_medium=referral&utm_campaign=repo_cc_oneword_domains&utm_content=related_tld_page)
