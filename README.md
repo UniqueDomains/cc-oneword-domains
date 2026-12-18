@@ -1,14 +1,14 @@
-# 92,645 Available One-Word .cc Domains
+# 95,503 Available One-Word .cc Domains
 
-92,645 one-word .cc names are free to register today. Cheapest first year $3.11 at Spaceship, renewal $8.26 there. 152 .cc sales in the last 12 months, median $1,040.
+95,503 one-word .cc names are free to register today. Cheapest first year $3.11 at Spaceship, renewal $8.26 there. 152 .cc sales in the last 12 months, median $1,040.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/cc?utm_source=github&utm_medium=referral&utm_campaign=repo_cc_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 92,645 names at unique.domains/tld/cc](https://unique.domains/tld/cc?utm_source=github&utm_medium=referral&utm_campaign=repo_cc_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/cc-oneword-domains/raw/main/cc.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/cc-oneword-domains/raw/main/cc.json) • [.com list (13,045 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (72,907 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (26,210)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/cc-oneword-domains/stargazers)
+**[See all 95,503 names at unique.domains/tld/cc](https://unique.domains/tld/cc?utm_source=github&utm_medium=referral&utm_campaign=repo_cc_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/cc-oneword-domains/raw/main/cc.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/cc-oneword-domains/raw/main/cc.json) • [.com list (13,530 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (75,162 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (26,666)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/cc-oneword-domains/stargazers)
 
 **How many one-word .cc domains are still available?**
 
-92,645 of the 113,228 .cc names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+95,503 of the 116,231 .cc names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .cc domain cost?**
 
@@ -44,13 +44,13 @@ The first 20 names of the file in alphabetical order.
 | abjudicated.cc  | available | $11            | —             | low    | 11     |
 | abthanage.cc    | available | $11            | —             | low    | 9      |
 | abutment.cc     | available | $4.98          | $13.98        | low    | 8      |
-| accipitary.cc   | available | $3.11          | $8.26         | low    | 10     |
 | accouche.cc     | available | $3.11          | $8.26         | low    | 8      |
 | acenaphthene.cc | available | $4.19          | $9.99         | low    | 12     |
 | acespec.cc      | available | $3.11          | $8.26         | low    | 7      |
 | achronic.cc     | available | $3.11          | $8.26         | low    | 8      |
 | acquiescence.cc | available | $3.11          | $8.26         | low    | 12     |
 | adaptation.cc   | resell    | —              | —             | medium | 10     |
+| addresser.cc    | available | $11            | —             | low    | 9      |
 | adhibit.cc      | available | $11            | —             | low    | 7      |
 | adiposis.cc     | available | $3.11          | $8.26         | low    | 8      |
 | adoptive.cc     | available | $3.11          | $8.26         | low    | 8      |
