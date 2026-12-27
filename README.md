@@ -1,14 +1,14 @@
-# 123,647 Available One-Word .cc Domains
+# 127,932 Available One-Word .cc Domains
 
-123,647 one-word .cc names are free to register today. Cheapest first year $3.11 at Spaceship, renewal $8.26 there. 156 .cc sales in the last 12 months, median $1,090.
+127,932 one-word .cc names are free to register today. Cheapest first year $3.11 at Spaceship, renewal $8.26 there. 158 .cc sales in the last 12 months, median $1,079.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/cc?utm_source=github&utm_medium=referral&utm_campaign=repo_cc_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 123,647 names at unique.domains/tld/cc](https://unique.domains/tld/cc?utm_source=github&utm_medium=referral&utm_campaign=repo_cc_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/cc-oneword-domains/raw/main/cc.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/cc-oneword-domains/raw/main/cc.json) • [.com list (21,955 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (98,720 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (30,691)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/cc-oneword-domains/stargazers)
+**[See all 127,932 names at unique.domains/tld/cc](https://unique.domains/tld/cc?utm_source=github&utm_medium=referral&utm_campaign=repo_cc_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/cc-oneword-domains/raw/main/cc.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/cc-oneword-domains/raw/main/cc.json) • [.com list (23,384 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (102,533 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (31,268)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/cc-oneword-domains/stargazers)
 
 **How many one-word .cc domains are still available?**
 
-123,647 of the 145,729 .cc names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+127,932 of the 150,170 .cc names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .cc domain cost?**
 
@@ -16,7 +16,7 @@ Spaceship is the cheapest first year today at $3.11, and renews at $8.26.
 
 **What do .cc domains sell for?**
 
-156 .cc sales in the last 12 months, median $1,090.
+158 .cc sales in the last 12 months, median $1,079.
 
 ## Download
 
@@ -52,14 +52,14 @@ The first 20 names of the file in alphabetical order.
 | adaptation.cc   | resell    | —              | —             | medium | 10     |
 | addresser.cc    | available | $11            | —             | low    | 9      |
 | adhibit.cc      | available | $11            | —             | low    | 7      |
-| adoptive.cc     | available | $3.11          | $8.26         | low    | 8      |
 | adviseress.cc   | available | $3.99          | $8.80         | low    | 10     |
-| aeroboat.cc     | available | $4.19          | $9.99         | low    | 8      |
 | affective.cc    | available | $4.98          | $13.98        | low    | 9      |
 | affixative.cc   | available | $4.19          | $9.99         | low    | 10     |
 | aflcio.cc       | available | $4.19          | $9.99         | low    | 7      |
 | afterbath.cc    | available | $3.11          | $8.26         | low    | 9      |
 | afterfeast.cc   | available | $4.98          | $13.98        | low    | 10     |
+| airmanship.cc   | available | $11            | $9.99         | low    | 10     |
+| airstrip.cc     | available | $8             | $8            | low    | 8      |
 
 ## What is in the data
 
