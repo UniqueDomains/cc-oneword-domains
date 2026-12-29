@@ -30,6 +30,7 @@ bb21d1dc-51e9-4047-b33c-27f957932d37,contralto.cc,available,3.11,8.26,high,low,9
 9964d522-561e-4c4c-8599-b432d0604e08,neesiinoside.cc,available,11,,high,low,12,unstoppable,,
 2d0e03bf-bd74-4fb4-ba1f-eaa8bcbc3021,diestock.cc,available,4.19,9.99,high,low,8,namesilo,,
 7bbc1908-01ca-46c6-8818-632336574b3d,mingling.cc,available,4.19,9.99,high,low,8,namesilo,,
+0cdbe986-1247-41d8-83b2-162996862cda,initiable.cc,available,4.19,9.99,high,low,9,namesilo,,
 ed3681a8-cc09-4d50-bb49-bee6c23840c5,recollimate.cc,available,3.11,8.26,high,low,11,spaceship,,
 7b1b3434-efc1-49ad-8eb2-4ecfff885eea,inwall.cc,available,4.19,9.99,high,low,6,namesilo,,
 6cb124c7-ab76-4143-8d95-0d78242fade2,sunbunny.cc,available,3.11,8.26,high,low,9,spaceship,,
@@ -56,6 +57,7 @@ c4ba909a-52ac-4de4-9506-4eca4d1c66b1,phonosurgery.cc,available,4.19,9.99,high,lo
 0864bb36-e4f4-404d-8b97-eefaa5281885,seruante.cc,available,8,8,high,low,8,cloudflare,,
 a63fff56-ae8e-4be7-aee0-912954b1541e,mealberry.cc,available,4.19,9.99,medium,low,9,namesilo,,
 773addf5-f8fd-47c7-9839-d3e3af10918c,courteously.cc,available,4.19,9.99,high,low,11,namesilo,,
+a11d4e1d-eb65-4d4c-b578-f000b61e5d2c,deracemize.cc,available,11,,medium,low,10,unstoppable,,
 0a2aa8ba-b397-4764-93ee-45b4888aeb3f,chickenlike.cc,available,8,8,high,low,11,cloudflare,,
 e1829c97-4e79-4eca-b85b-4c57fd1a732a,nightdream.cc,available,4.19,9.99,high,low,10,namesilo,,
 7a11fb2f-8bb9-4c8a-a8df-9751f64261f2,gibson.cc,resell,,,high,low,6,"Spaceship, Inc.",14/06/2026 22:05,14/06/2027 22:05
@@ -373,6 +375,7 @@ e20d7484-d584-4166-90a7-97bd955a9116,indow.cc,available,3.11,8.26,high,low,5,spa
 26c16277-cd35-43f4-a3eb-d17b3b2745a2,god.cc,resell,,,high,medium,3,"GoDaddy.com, LLC",07/12/2002 14:45,07/12/2027 14:45
 757d0c2b-9218-4e88-ba15-c4c3a4cdbfb0,autotomy.cc,available,11,13.98,high,low,8,unstoppable,,
 8de5ac02-2f11-43b6-8f3e-0e9da370317f,darpatnidar.cc,available,8,8,high,low,11,cloudflare,,
+b2950996-79ae-49fd-8752-0842ec2fff65,annualise.cc,available,3.4,8.55,medium,low,9,porkbun,,
 476c518a-e022-42a2-9e25-90f9d18e4a49,nincompoop.cc,available,3.99,8.8,high,low,10,dynadot,,
 f32e1d46-51ae-4e05-b2e8-ce86da0aba0a,pujari.cc,available,4.19,9.99,high,low,6,namesilo,,
 b9001885-a0aa-4122-be79-8791cc6e9858,stereotactic.cc,available,4.19,9.99,high,low,12,namesilo,,
@@ -716,7 +719,7 @@ cdee8793-e162-4119-b8bb-804e0c881d34,reanalysable.cc,available,4.19,9.99,high,lo
 d00aeed0-47e4-4a9c-a5fb-8a55936435ba,chigoe.cc,available,4.19,9.99,high,low,6,namesilo,,
 67ca4ffa-5190-4e79-8cda-2ea329f0c3c1,oliguric.cc,available,4.19,9.99,medium,low,8,namesilo,,
 5a581fff-6af6-4b76-aba2-3ffacebd387f,cichlidae.cc,available,4.19,9.99,high,low,9,namesilo,,
-1fe67d4c-db14-4e67-a4ca-f8734feb1c80,dextro.cc,available,4.19,9.99,high,low,6,namesilo,,
+1fe67d4c-db14-4e67-a4ca-f8734feb1c80,dextro.cc,available,3.99,8.8,high,low,6,dynadot,,
 4f5676e9-14f2-4570-ae36-73cfee04920c,metapophysis.cc,available,8,8,high,low,12,cloudflare,,
 42c2680a-c7d9-4e27-bd54-217635986e95,postoperative.cc,available,4.98,13.98,high,low,14,namecheap,,
 aa5406e9-8139-4755-9ab2-d7988ae11fa7,pretermit.cc,available,3.11,8.26,high,low,9,spaceship,,
@@ -960,7 +963,7 @@ e8d7ccf2-8622-483e-9f65-7192143c8390,mocvd.cc,available,8,8,high,low,5,cloudflar
 c89fd7ef-854a-44a4-9ba8-62a4eb468215,peepe.cc,available,3.11,8.26,high,low,5,spaceship,,
 63f0e3d0-e7e3-4d86-b0ee-a597494c356a,clothe.cc,available,3.11,8.26,high,low,6,spaceship,,
 d711c090-d08b-4492-9ca9-005c3d0f2fdd,speight.cc,available,4.19,9.99,high,low,7,namesilo,,
-7f0862af-a105-440a-b90a-4df2d894d43b,gracious.cc,available,4.19,9.99,high,low,8,namesilo,,
+7f0862af-a105-440a-b90a-4df2d894d43b,gracious.cc,available,8,8,high,low,8,cloudflare,,
 bf8aaf82-2833-4777-90df-cc08098ab561,acylanilide.cc,available,3.11,8.26,high,low,11,spaceship,,
 5a6be5f7-194e-4e02-8362-0ce8d5c2cc8d,pitcherful.cc,available,4.19,9.99,high,low,10,namesilo,,
 86761cf3-88e8-4402-bfb3-912baa4cd6f0,lauriferous.cc,available,11,,high,low,11,unstoppable,,
@@ -996,6 +999,3 @@ fe5fcaef-712e-447a-8999-c33d368ad41b,superskinny.cc,available,3.11,8.26,high,low
 b6bb6b43-e698-49b7-a2b4-944ae7069c7a,selfexile.cc,available,3.11,8.26,high,low,10,spaceship,,
 fc10afe3-7885-44e6-bd0b-6134872d5d7b,charging.cc,resell,,,high,low,8,Dynadot Inc,14/09/2024 08:01,14/09/2027 08:01
 468400e8-7ae3-4cb1-91ca-5761c6020a72,tinclad.cc,available,3.11,8.26,high,low,7,spaceship,,
-091cc5fa-ceb0-4f9f-b9a2-44235600ad01,overwater.cc,available,4.19,9.99,high,low,9,namesilo,,
-522ea3fa-dba2-4fcc-a90b-c7d5edb63a9c,checkride.cc,available,4.98,13.98,high,low,9,namecheap,,
-a62dcb1d-9046-4a3e-8d36-c9fe3159cb2f,polypary.cc,available,3.11,8.26,high,low,8,spaceship,,
